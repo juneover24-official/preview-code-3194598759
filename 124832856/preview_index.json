@@ -1,7 +1,7 @@
 {
   "qq_number": "3194598759",
   "group_number": "124832856",
-  "updated_at": "2026-07-05T03:37:28+00:00",
+  "updated_at": "2026-12-07T08:12:18+00:00",
   "skins": [
     {
       "name": "奶白心事",
@@ -68,6 +68,13 @@
       "file": "白桃奶芙融.bdi",
       "thumb": "白桃奶芙融.bdi_py_26_light_thumb.png",
       "full": "白桃奶芙融.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "淚の晦涩",
+      "file": "淚の晦涩.bds",
+      "thumb": "淚の晦涩.bds_py_26_light_thumb.png",
+      "full": "淚の晦涩.bds_py_26_light_thumb.png",
+      "file_id": "114408ccab6d1924198afe49da3d85fb"
     }
   ]
 }
